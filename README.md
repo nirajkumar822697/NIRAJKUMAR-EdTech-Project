@@ -4,11 +4,11 @@ A Power BI dashboard project analyzing online course data to uncover learner eng
 
 ## Author
 
-**Johit Kumar**
-- RTU Roll No: 23EACCS140
-- Email: johitkumarjha@gmail.com
-- GitHub: [JOHITKUMAR](https://github.com/JOHITKUMAR)
-- LinkedIn: [johit-kumar](https://www.linkedin.com/in/johit-kumar-3bb662198/)
+**Niraj Kumar**
+- RTU Roll No: 23EACCS814
+- Email: Niraj822697@gmail.com
+- GitHub:https://github.com/nirajkumar822697
+- LinkedIn:https://www.linkedin.com/in/niraj-kumar-754b672b3/
 
 ## Project Overview
 
@@ -120,9 +120,6 @@ edtech-project/
 > **Note:** The original `.pbix` Power BI file is not included in this repository. Only the dataset and dashboard screenshots are provided. If you'd like to reproduce the dashboard, open `data_Online_Courses.csv` in Power BI Desktop and recreate the visuals shown in `images/`.
 
 ## Dashboard Preview
-
-### Title Page
-![Title Page](images/01_title_page.png)
 
 ### Q1 — Total Number of Courses (After Cleaning)
 ![Q1](images/02_q1_total_courses.png)
